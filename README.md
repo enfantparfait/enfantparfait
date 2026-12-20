@@ -16,14 +16,14 @@
 
 ## 👋 About me
 
-I'm **neeptun**, an 18yo independent developer based in France.
+I'm **neeptun**, an 18-year-old independent developer based in France.
 
 I build desktop software with a focus on clean, minimal interfaces. Right now nearly all of my time goes into **AMORIA**, a music app I design, code and ship on my own.
 
 - 🚀 Working on **AMORIA** (Windows desktop app, public releases since v0.1.0)
 - 🎨 Care most about UI/UX and how an app *feels* to use
 - 🐍 Also write Python scripts to automate everyday tasks
-- 🇨🇳 Learning Mandarin, into Japanese culture, music and games
+- 🌏 Learning Mandarin, into Japanese culture, music and games
 
 ---
 
@@ -35,7 +35,7 @@ I build desktop software with a focus on clean, minimal interfaces. Right now ne
 
 AMORIA is a desktop music app that aims to bring several streaming services into a single, consistent interface, so you don't have to jump between apps to listen, organise playlists or see what you listen to.
 
-| | |
+| | AMORIA |
 |:---|:---|
 | **Latest version** | v0.2.0, reworked Windows interface |
 | **Platform** | Windows (x64) |
@@ -66,14 +66,6 @@ AMORIA is a desktop music app that aims to bring several streaming services into
 </p>
 <p>
   <img src="https://skillicons.dev/icons?i=vscode,git,github,windows" alt="Tools" />
-</p>
-
----
-
-## 📊 Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=enfantparfait&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution graph" />
 </p>
 
 ---
