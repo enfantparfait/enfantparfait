@@ -16,7 +16,7 @@
 
 ## 👋 About me
 
-I'm **neeptun**, an 18-year-old independent developer based in France.
+I'm **neeptun**, an 18yo independent developer based in France.
 
 I build desktop software with a focus on clean, minimal interfaces. Right now nearly all of my time goes into **AMORIA**, a music app I design, code and ship on my own.
 
