@@ -1,150 +1,83 @@
-# neeptun
+<h1 align="center">neeptun</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Independent+Developer;Building+AMORIA;Turning+ideas+into+reality." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=520&lines=Independent+developer+from+France;Building+AMORIA+%E2%80%94+v0.2.0+out+now;One+app+for+all+your+music." alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/enfantparfait">
-    <img src="https://img.shields.io/badge/GitHub-enfantparfait-181717?style=flat-square&logo=github" alt="GitHub" />
-  </a>
   <img src="https://img.shields.io/badge/Location-France-181717?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
-  <img src="https://img.shields.io/badge/Status-Developing-181717?style=flat-square" alt="Status" />
+  <img src="https://img.shields.io/badge/Languages-FR%20%C2%B7%20EN%20%C2%B7%20%E4%B8%AD%E6%96%87%20(learning)-181717?style=flat-square" alt="Languages" />
+  <a href="https://github.com/enfantparfait/amoria-releases/releases/latest">
+    <img src="https://img.shields.io/github/v/release/enfantparfait/amoria-releases?style=flat-square&label=AMORIA&color=181717" alt="AMORIA latest release" />
+  </a>
 </p>
 
 ---
 
-## 👨‍💻 About Me
+## 👋 About me
 
-Hey! I'm **neeptun**, an 18-year-old independent developer from France.
+I'm **neeptun**, an 18yo independent developer based in France.
 
-I'm passionate about technology, software development and creating digital experiences. I enjoy exploring new ideas, learning new technologies and turning concepts into functional projects.
+I build desktop software with a focus on clean, minimal interfaces. Right now nearly all of my time goes into **AMORIA**, a music app I design, code and ship on my own.
 
-I believe in building things with purpose, focusing on clean design, simplicity and functionality.
-
-- 💻 Independent / Freelance Developer
-- 🌍 Based in France
-- 🗣️ French, English & Mandarin (learning)
-- 🧠 Constantly learning and improving my development skills
-- 🎨 Interested in UI/UX, software architecture and digital products
-- 🚀 Currently building **AMORIA**
+- 🚀 Working on **AMORIA** (Windows desktop app, public releases since v0.1.0)
+- 🎨 Care most about UI/UX and how an app *feels* to use
+- 🐍 Also write Python scripts to automate everyday tasks
+- 🇨🇳 Learning Mandarin, into Japanese culture, music and games
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## 🎧 AMORIA
 
-### Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,ts,lua" alt="Programming Languages" />
+<p align="center">
+  <i>One app. All your music services. One library.</i>
 </p>
 
-### Tools & Development Environment
+AMORIA is a desktop music app that aims to bring several streaming services into a single, consistent interface, so you don't have to jump between apps to listen, organise playlists or see what you listen to.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,windows" alt="Development Tools" />
-</p>
-
-### Areas of Interest
-
-| Field | Interests |
+| | |
 |:---|:---|
-| Software Development | Applications & software engineering |
-| Frontend Development | Modern interfaces & user experience |
-| Backend Development | APIs, application logic & integrations |
-| Automation | Python scripts & workflow automation |
-| UI/UX | Minimalist and intuitive interfaces |
-| Architecture | Application structure & scalability |
+| **Latest version** | v0.2.0, reworked Windows interface |
+| **Platform** | Windows (x64) |
+| **Status** | Early development, releases published regularly |
+| **Download** | [Latest installer →](https://github.com/enfantparfait/amoria-releases/releases/latest) |
 
----
+**Roadmap**
 
-## 🚀 Featured Project
-
-<p align="center">
-  <img src="https://img.shields.io/badge/AMORIA-MAIN_PROJECT-181717?style=for-the-badge" alt="AMORIA Main Project" />
-</p>
-
-<h3 align="center">AMORIA — A Unified Music Experience</h3>
+- [x] First public Windows build (v0.1.0)
+- [x] Interface rework (v0.2.0)
+- [ ] Connect multiple streaming services
+- [ ] Unified library across services
+- [ ] Playlist sync between platforms
+- [ ] Listening statistics
 
 <p align="center">
-  <i>One platform. Multiple music services. One experience.</i>
-</p>
-
-**AMORIA** is my main ongoing project: a modern music application designed to bring multiple streaming services together in one unified environment.
-
-The idea is to simplify music consumption by allowing users to connect their existing streaming accounts and manage their music through a single, consistent interface.
-
-### ✨ Vision & Planned Features
-
-- 🎧 **Multi-service Integration** — Connect multiple music streaming platforms.
-- 📚 **Unified Music Library** — Access music collections in one place.
-- 🔄 **Smart Synchronization** — Synchronize playlists and music libraries.
-- 🎨 **Premium UI/UX** — Minimalist, elegant and modern interface.
-- 📊 **Listening Statistics** — Discover personal listening habits and insights.
-- 🎵 **Playlist Management** — Organize music across supported services.
-- 🖥️ **Desktop First** — A dedicated desktop experience.
-
-### 🎯 Project Philosophy
-
-AMORIA aims to combine the best aspects of existing music platforms while creating its own identity.
-
-The focus is on simplicity, performance, consistency and a premium user experience.
-
-**Current status:** In development.
-
-<p align="center">
-  <a href="https://github.com/enfantparfait/amoria-releases">
-    <img src="https://img.shields.io/badge/Explore-AMORIA_Releases-181717?style=for-the-badge&logo=github" alt="AMORIA Releases" />
+  <a href="https://github.com/enfantparfait/amoria-releases/releases/latest">
+    <img src="https://img.shields.io/badge/Download-AMORIA_for_Windows-181717?style=for-the-badge&logo=windows&logoColor=white" alt="Download AMORIA" />
   </a>
 </p>
 
 ---
 
-## 📊 GitHub Statistics
+## 🛠️ Stack
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=enfantparfait&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&rank_icon=github" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=enfantparfait&layout=compact&theme=transparent&hide_border=true" height="165" alt="Top Languages" />
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,python,rust,tauri,lua" alt="Languages" />
 </p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=enfantparfait&theme=transparent&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=enfantparfait&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution Graph" />
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,windows" alt="Tools" />
 </p>
 
 ---
 
-## 🌏 Beyond Coding
-
-Outside of development, I'm interested in:
-
-- 🎵 Music and audio technology
-- 🌏 Languages and different cultures
-- 🇯🇵 Japanese culture and travel
-- 🎮 Gaming and digital entertainment
-- 💡 Creative ideas and new technologies
-
----
-
-## 🤝 Let's Connect
-
-I'm open to interesting projects, collaborations and discussions about technology and development.
+## 📊 Activity
 
 <p align="center">
-  <a href="https://github.com/enfantparfait">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
-  </a>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=enfantparfait&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution graph" />
 </p>
 
 ---
 
 <p align="center">
-  <i>"Building ideas into something meaningful."</i>
-</p>
-
-<p align="center">
-  <sub>© 2026 neeptun · Built with curiosity.</sub>
+  <sub>Open to feedback on AMORIA — <a href="https://github.com/enfantparfait/amoria-releases/issues">open an issue</a> if something breaks or you have an idea.</sub>
 </p>
