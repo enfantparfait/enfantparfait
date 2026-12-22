@@ -1,75 +1,133 @@
 <h1 align="center">neeptun</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=520&lines=Independent+developer+from+France;Building+AMORIA+%E2%80%94+v0.2.0+out+now;One+app+for+all+your+music." alt="Typing SVG" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=2600&pause=1600&color=F0F6FC&center=true&vCenter=true&width=640&height=44&lines=I+build+software+that+feels+good+to+use;Making+Osonya%2C+a+music+player+for+Windows;Designed%2C+coded+and+shipped+by+one+person" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=2600&pause=1600&color=1F2328&center=true&vCenter=true&width=640&height=44&lines=I+build+software+that+feels+good+to+use;Making+Osonya%2C+a+music+player+for+Windows;Designed%2C+coded+and+shipped+by+one+person" alt="I build software that feels good to use. Making Osonya, a music player for Windows." />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Location-France-181717?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
-  <img src="https://img.shields.io/badge/Languages-FR%20%C2%B7%20EN%20%C2%B7%20%E4%B8%AD%E6%96%87%20(learning)-181717?style=flat-square" alt="Languages" />
-  <a href="https://github.com/enfantparfait/amoria-releases/releases/latest">
-    <img src="https://img.shields.io/github/v/release/enfantparfait/amoria-releases?style=flat-square&label=AMORIA&color=181717" alt="AMORIA latest release" />
-  </a>
+  <a href="https://github.com/enfantparfait/osonya-releases"><b>Osonya</b></a> &nbsp;·&nbsp; <a href="#toolbox"><b>Toolbox</b></a> &nbsp;·&nbsp; <a href="#say-hi"><b>Say hi</b></a>
 </p>
 
----
+Hi! I'm 18, I live in France, and I make desktop apps on my own.
 
-## 👋 About me
+My music used to be everywhere: files here, playlists there, a different app for each. And no player I tried felt right. Too cluttered, or just not nice to look at.
 
-I'm **neeptun**, an 18yo independent developer based in France.
+**So I'm making my own.** It takes nearly all of my time, and what I care about most is how it _feels_ to use.
 
-I build desktop software with a focus on clean, minimal interfaces. Right now nearly all of my time goes into **AMORIA**, a music app I design, code and ship on my own.
+<table>
+  <tr>
+    <td>🎧</td>
+    <td><b>Building</b></td>
+    <td>Osonya, soon in its first release under that name</td>
+  </tr>
+  <tr>
+    <td>🌏</td>
+    <td><b>Learning</b></td>
+    <td>Mandarin (你好!)</td>
+  </tr>
+  <tr>
+    <td>🎮</td>
+    <td><b>Into</b></td>
+    <td>Music, games, anime, manga, and Japanese culture in general</td>
+  </tr>
+  <tr>
+    <td>🤝</td>
+    <td><b>Open to</b></td>
+    <td>Working with other developers and designers</td>
+  </tr>
+</table>
 
-- 🚀 Working on **AMORIA** (Windows desktop app, public releases since v0.1.0)
-- 🎨 Care most about UI/UX and how an app *feels* to use
-- 🐍 Also write Python scripts to automate everyday tasks
-- 🌏 Learning Mandarin, into Japanese culture, music and games
+## Osonya
 
----
+<a href="https://github.com/enfantparfait/osonya-releases">
+  <img src="https://github.com/user-attachments/assets/f9af96e3-bae7-4ae9-ac2b-ce84bf2328f0" alt="Osonya. One world. Every sound." width="100%" />
+</a>
 
-## 🎧 AMORIA
+<h3 align="center">A music player for the music you own.</h3>
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <b>Everything in one place</b><br /><br />
+      The folders on your PC and your Navidrome or Jellyfin server, side by side.
+    </td>
+    <td width="33%" valign="top">
+      <b>The color of the record</b><br /><br />
+      Put an album on, and the window takes on the color of its cover.
+    </td>
+    <td width="33%" valign="top">
+      <b>Better with friends</b><br /><br />
+      Chat inside the app, and show what you're playing on Discord.
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <i>One app. All your music services. One library.</i>
+  <a href="https://github.com/enfantparfait/osonya-releases"><b>Discover Osonya →</b></a>
 </p>
-
-AMORIA is a desktop music app that aims to bring several streaming services into a single, consistent interface, so you don't have to jump between apps to listen, organise playlists or see what you listen to.
-
-| | AMORIA |
-|:---|:---|
-| **Latest version** | v0.2.0, reworked Windows interface |
-| **Platform** | Windows (x64) |
-| **Status** | Early development, releases published regularly |
-| **Download** | [Latest installer →](https://github.com/enfantparfait/amoria-releases/releases/latest) |
-
-**Roadmap**
-
-- [x] First public Windows build (v0.1.0)
-- [x] Interface rework (v0.2.0)
-- [ ] Connect multiple streaming services
-- [ ] Unified library across services
-- [ ] Playlist sync between platforms
-- [ ] Listening statistics
 
 <p align="center">
-  <a href="https://github.com/enfantparfait/amoria-releases/releases/latest">
-    <img src="https://img.shields.io/badge/Download-AMORIA_for_Windows-181717?style=for-the-badge&logo=windows&logoColor=white" alt="Download AMORIA" />
-  </a>
+  <sub>Coming soon to Windows: accounts are not open to everyone yet.</sub>
 </p>
 
----
+<details>
+<summary><b>The story so far</b></summary>
 
-## 🛠️ Stack
+<br />
+
+- **0.1** &nbsp; The first public version: your library, playlists, home servers, sync between PCs.
+- **0.2** &nbsp; Nacre, the first visual style of its own.
+- **0.3** &nbsp; Friends, chat and Discord.
+- **0.4** &nbsp; A full redesign, colored by each cover.
+- **Next** &nbsp; A new name. AMORIA becomes Osonya, and accounts open to everyone.
+
+</details>
+
+## Toolbox
+
+**Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,python,rust,tauri,lua" alt="Languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,rust,python,lua,html,css&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=ts,js,rust,python,lua,html,css&theme=light" alt="TypeScript, JavaScript, Rust, Python, Lua, HTML, CSS" />
+  </picture>
 </p>
+
+**Apps and interfaces**
+
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,windows" alt="Tools" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tauri,react,tailwind,vite,vitest&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=tauri,react,tailwind,vite,vitest&theme=light" alt="Tauri, React, Tailwind CSS, Vite, Vitest" />
+  </picture>
 </p>
 
----
+**Data and servers**
 
-<p align="center">
-  <sub>Open to feedback on AMORIA — <a href="https://github.com/enfantparfait/amoria-releases/issues">open an issue</a> if something breaks or you have an idea.</sub>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=supabase,postgres,sqlite,cloudflare&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=supabase,postgres,sqlite,cloudflare&theme=light" alt="Supabase, PostgreSQL, SQLite, Cloudflare" />
+  </picture>
 </p>
+
+**Everyday tools**
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode,git,github,nodejs,pnpm,windows&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=vscode,git,github,nodejs,pnpm,windows&theme=light" alt="VS Code, Git, GitHub, Node.js, pnpm, Windows" />
+  </picture>
+</p>
+
+TypeScript and React for what you see, Rust for what you hear, Python to automate everyday tasks.
+
+## Say hi
+
+Tried Osonya and something bothered you? Have an idea, or a project we could make together?
+
+**[Open an issue](https://github.com/enfantparfait/osonya-releases/issues/new)** and tell me about it. Small things count too.
